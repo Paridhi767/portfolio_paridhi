@@ -1,11 +1,77 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title></title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio Page</title>
+  <link rel="stylesheet" type="text/css" href="style.css" />
 </head>
 <body>
 
+  <!-- Background Video (works from a public source) -->
+  <video autoplay muted loop playsinline id="bg-video" aria-hidden="true">
+    <source src="video.mp4" type="video/mp4">
+    <!-- Fallback text -->
+    Your browser does not support the video tag.
+  </video>
+
+  <!-- Small DOM message box -->
+  <div id="domMessage">Welcome to my Portfolio!</div>
+
+  <!-- Your original content (kept the same text/content you had) -->
+  <header>
+      <h1>Paridhi Adhikari</h1>
+  </header>
+
+  <nav>
+      <a href="#home">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="home">
+      <h2>Welcome</h2>
+      <p>This is my professional portfolio where I showcase my skills and projects. I am currently pursuing my bachelore's degree from Herald College Kathmandu.</p>
+  </section>
+
+  <section id="Projects">
+      <h2>My Projects</h2>
+      <p>Weather App</p>
+      <p>Banking Operation</p>
+      <p>To-Do List</p>
+  </section>
+
+  <section id="Skills">
+      <h2>My Skills</h2>
+      <p>Html</p>
+      <p>Css</p>
+      <p>Java</p>
+      <p>Php</p>
+  </section>
+
+  <section id="contact">
+      <h2>Contact Me</h2>
+      <form id="form">
+      <label>Name:</label>
+      <input type="text" id="Name" placeholder="Enter your name"><br>
+      <label>Email:</label>
+      <input type="text" id="Email" placeholder="Enter your email"><br>
+      <label>Message:</label>
+      <input type="text" id="Message" placeholder="Enter your message"><br>
+      <button type="submit" id="button">Submit</button>
+    </form>
+    <div id= "form-message"></div>
+  </section>
+      <p>If you would like to reach out, feel free to email me at:</p>
+      <p><strong>Email:</strong> Paridhiadhikari13@gmail.com</p>
+
+  
+
+  <footer>
+      <p>©  2025 Your Name. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
